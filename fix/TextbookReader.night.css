@@ -1,0 +1,13 @@
+/* Tungi rejim. TextbookReader.module.css faylining ENG OXIRIGA qo'shing.
+   Tartib muhim: .picked/.ok/.bad .opt dan keyin turishi kerak. */
+:global([data-mode="night"]) .intro { background: var(--gold-soft); border-color: rgba(226, 184, 92, .35); }
+:global([data-mode="night"]) .term { background: var(--surface-2); border-color: rgba(226, 184, 92, .35); color: var(--gold); }
+:global([data-mode="night"]) .opt,
+:global([data-mode="night"]) .input,
+:global([data-mode="night"]) .select { background: var(--surface-2); border-color: var(--line-2); }
+:global([data-mode="night"]) .picked { background: var(--accent-soft); border-color: var(--accent); }
+:global([data-mode="night"]) .ok { background: rgba(46, 158, 106, .22) !important; }
+:global([data-mode="night"]) .bad { background: rgba(208, 83, 60, .22) !important; }
+:global([data-mode="night"]) .finishReady { background: rgba(46, 158, 106, .12); }
+:global([data-mode="night"]) .currentIcon { background: var(--accent-soft); color: var(--accent); }
+:global([data-mode="night"]) .mistakeCard { background: var(--terra-soft); color: var(--terra); }
